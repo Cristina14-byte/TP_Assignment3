@@ -2,6 +2,7 @@ module com.cristina.assignment3 {
     requires javafx.controls;
     requires javafx.fxml;
     requires javafx.web;
+    requires javafx.base;
 
     requires org.controlsfx.controls;
     requires com.dlsc.formsfx;
@@ -11,7 +12,11 @@ module com.cristina.assignment3 {
     requires eu.hansolo.tilesfx;
     requires com.almasb.fxgl.all;
     requires java.sql;
+    requires java.desktop;
 
-    opens com.cristina.assignment3 to javafx.fxml;
-    exports com.cristina.assignment3;
+    exports presentation;
+    opens presentation to javafx.fxml;
+    exports main;
+    opens main to javafx.fxml;
+    opens model to javafx.base;
 }
