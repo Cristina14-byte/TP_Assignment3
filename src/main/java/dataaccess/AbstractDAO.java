@@ -1,6 +1,5 @@
 package dataaccess;
 
-import java.beans.IntrospectionException;
 import java.beans.PropertyDescriptor;
 import java.lang.reflect.*;
 import java.sql.Connection;

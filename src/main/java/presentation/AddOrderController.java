@@ -79,7 +79,7 @@ public class AddOrderController implements Initializable {
             productBLL.updateProduct(product);
 
             BillBLL billBLL = new BillBLL();
-            Bill bill = new Bill(product.getId(), order.getQuantity(), order.getQuantity() * product.getPrice(), LocalDateTime.now());
+            Bill bill = new Bill(order.getId(), order.getQuantity(), order.getQuantity() * product.getPrice(), LocalDateTime.now());
             billBLL.insertBill(bill);
 
             Utility.showAlert(Alert.AlertType.INFORMATION, "Success", "Order added successfully");
